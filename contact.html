@@ -1,0 +1,72 @@
+<html>
+    
+    <head>
+        <title> Portfolio </title>
+        <link href="CSS.css" rel="stylesheet">   
+
+    </head>
+       
+    <body bgcolor ="#042535">
+                <div class="header">
+                 
+                    <div class="header-gauche">
+                        <img src="../images/pp.png" alt="Photo de profil" class="avatar">
+                        <p class="mon-nom">Kilyan ROMO MORENO</p>
+                        <p class="mon-titre">Étudiant en BTS SIO — option SISR</p>
+                        <p class="mes-infos">
+
+                          Permis : Permis B (Véhiculé)
+                        </p>
+                    </div>
+                    
+                    <div class="header-droite">
+                        <p class="section-titre">À propos</p>
+                        <p class="apropos-texte">
+                            Bonjour, bienvenu sur mon porfolio je me présente  Kilyan Romo Moreno, j'suis en BTS SIO option SISR au Lycée Parc des Loges à Évry. Je me suis orienté vers l'informatique parce que c'est un domaine qui m'a toujours attiré, surtout tout ce qui touche aux réseaux et aux systèmes. J'ai déjà eu l'occasion de faire plusieurs stages qui m'ont permis de mettre en pratique ce que j'apprends en cours, et ça m'a vraiment confirmé que c'est ce que je veux faire. Je suis quelqu'un de motivé et j'aime bien comprendre comment les choses fonctionnent, que ce soit un réseau, un serveur ou un périphérique en panne.
+                        </p>
+                    </div>
+
+                </div>
+                      
+                <nav class="navbar">
+                    
+                  <a href="index.html">Accueil</a>
+                  <a href="index.html#competences">Compétences</a>
+                  <a href="index.html#projets">Projets</a>
+                  <a href="index.html#experiences">Expériences</a>
+                  <a href="index.html#formation">Formation</a>
+                  <a href="veille.html#veille">Veille Technologique</a>
+                  <a href="site.html#site">Site marchand</a>
+                  <a href="contact.html" style="color: #00ffea;">Contact & CV</a>
+                
+                
+                </nav>
+                
+                <div class="section" id="contact">
+                    <p class="section-titre">Me contacter</p>
+                    <hr>
+                    <form action="envoie.php" method="POST">
+                        <label for="name">Votre Nom :</label>
+                        <input type="text" id="name" name="name">
+
+                        <label for="email">Votre Email :</label>
+                        <input type="email" id="email" name="email">
+
+                        <label for="message">Votre Message :</label>
+                        <textarea id="message" name="message" rows="5"></textarea>
+
+                        <button type="submit" class="btn-envoi">Envoyer</button>
+                    </form>     
+                </div>
+
+               <div class="cv-section">
+
+                    <a href="cv.pdf" download="CV_kromo.pdf" class="cv-telecharger-btn"> Télécharger Le CV</a>
+
+                </div>
+                
+                
+
+
+    </body>   
+</html>

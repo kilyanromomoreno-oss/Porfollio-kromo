@@ -1,0 +1,274 @@
+.header {
+  background-color: #063347;
+  border-bottom: 2px solid #00aaff;
+  padding: 30px;
+  display: flex;       
+  align-items: center;  
+  gap: 24px;         
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #00aaff;
+}
+
+.pfp {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;       
+  background-color: #00aaff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #042535;
+}
+
+
+.mon-nom {
+  align : center; 
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.mon-titre {
+  color: #00aaff;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.mes-infos {
+  color: #aac8d8;
+  font-size: 13px;
+  line-height: 2;   
+}
+
+
+.header-gauche {
+  display: flex;
+  flex-direction: column;  
+  align-items: center;     
+  text-align: center;
+  min-width: 200px;       
+}
+
+.header-droite {
+  flex: 1;
+  padding: 20px;              
+  background-color: #052e42;  
+  border: 1px solid #0a4a6a;  
+  border-radius: 10px;      
+}
+
+.section-titre {
+
+  color: #00aaff;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.apropos-texte {
+  color: #cce0ea;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.header-droite {
+  flex: 1;
+  padding: 20px;              
+  background-color: #052e42;  
+  border: 1px solid #0a4a6a;  
+  border-radius: 10px;      
+}
+
+.section {
+    background-color: #063347;
+    border-radius: 30px;
+    padding: 40px;
+    margin: 70px auto;
+    border: 1px solid #0a4a6a;
+    max-width: 1000px;
+}
+
+
+.education {
+      font-size: 13px;
+      color: #7aadbc;
+      margin: 3px 0;
+}
+
+.periode  {
+  color: #1ba7f3;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #8fb6c9;
+    opacity: 0.6; 
+}
+
+
+.skill {
+      font-size: 15px;
+      color: #7aadbc;
+      margin: 3px 0;
+}
+
+.date-badge {
+  font-size: 12px;
+  color: #00aaff;
+  background-color: rgba(0, 170, 255, 0.1); 
+  padding: 3px 10px;                         
+  border-radius: 20px;                       
+}
+
+.tags {
+  display: flex;     
+  flex-wrap: wrap;  
+  gap: 8px;          
+}
+
+.tag {
+  background-color: rgba(0, 170, 255, 0.1);
+  border: 1px solid rgba(0, 170, 255, 0.25); 
+  color: #cce0ea;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 5px;                
+}
+
+.projet-case {
+  background-color: #052e42;
+  border: 1px solid #0a4a6a;
+  border-radius: 10px;
+  padding: 20px;
+
+}
+
+
+.projet-titre {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: #063347;
+    border-bottom: 2px solid #00aaff;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 14px;
+    z-index: 1000;
+}
+
+.navbar a {
+    color: #cce0ea;
+    text-decoration: none;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.2s;
+}
+
+.navbar a:hover {
+    color: #00aaff;
+}
+
+.section form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 20px auto;
+    color: white;
+}
+
+.section input, .section textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #0a4a6a;
+    background-color: #063347;
+    color: white;
+}
+
+.btn-envoi {
+    padding: 10px;
+    background-color: #00aaff;
+    border: none;
+    border-radius: 5px;
+    color: #042535;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-envoi:hover {
+    background-color: #0088cc;
+}
+
+
+
+.cv-section {
+    padding: 20px;
+    max-width: 400px;
+    margin : 0 auto ;
+}
+
+
+.cv-telecharger-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #124d68; 
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px; 
+    font-family: sans-serif;
+    font-weight: bold;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.cv-telecharger-btn:hover {
+    background-color: #0088cc;
+}
+
+
+.exo {
+  display: block;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+
+.entreprise {
+  display: block;
+  margin: 0 auto;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #00aaff;
+}
+
+
+.ecrire {
+      font-size: 18px;
+      color: #7aadbc;
+      margin: 3px 0;
+}
